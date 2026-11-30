@@ -43,3 +43,43 @@ Every decision made on the Flash-Sale Platform, and why. Add new entries at the 
 - **Decided by:** me
 - **Decision:** `develop` is the default branch. Each feature or bug gets its own branch: `feature/<name>`, `defect/<name>`, and so on.
 - **Why:** no reason given.
+
+## D4. Load-test pass targets
+
+- **Date:** 2026-11-30
+- **Decided by:** me (accepted the AI's suggestion)
+- **Decision:** a load-test level passes only if all of these hold:
+  - zero double-sold seats
+  - 95% of requests under 500 ms
+  - fewer than 1% unexpected errors, not counting the mock payment's deliberate failures or "sold out" replies
+- **Why:** no reason given.
+
+## D5. "Users" means concurrent users
+
+- **Date:** 2026-11-30
+- **Decided by:** me
+- **Decision:** "10k users" means 10,000 virtual users active at once, not 10,000 orders over a run.
+- **Why:** no reason given.
+- **Still open:** whether the 1M level also runs truly concurrent, given the cost.
+
+## D6. The 1M level is simulated or extrapolated
+
+- **Date:** 2026-11-30
+- **Decided by:** me
+- **Decision:** don't run 1M concurrent users for real. Load-test one component at a time within budget, then calculate what 1M would need. Settles the open point in D5.
+- **Why:** no reason given.
+- **In the write-up:** label the 1M result as an estimate.
+
+## D7. `docs/` branch prefix
+
+- **Date:** 2026-11-30
+- **Decided by:** me (accepted the AI's suggestion)
+- **Decision:** documentation-only changes go on `docs/<name>` branches. Adds to D3.
+- **Why:** no reason given.
+
+## D8. Open a pull request when a feature is complete
+
+- **Date:** 2026-11-30
+- **Decided by:** me
+- **Decision:** when the work on a feature is complete, open a pull request into `develop`. Adds to D3.
+- **Why:** no reason given.
