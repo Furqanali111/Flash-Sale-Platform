@@ -25,5 +25,6 @@ A learning project: Temporal, Postgres, Kubernetes and scaling, load-tested at 1
 - Each piece of work gets its own branch, cut from `develop`:
   - `feature/<feature-name>` for features
   - `defect/<bug-name>` for bugs
+  - `docs/<name>` for documentation-only changes
 - Use the same pattern for other kinds of work, but ask me before adding a new prefix.
 - Don't commit feature or bug work directly to `develop`.
