@@ -9,8 +9,7 @@ A learning project: Temporal, Postgres, Kubernetes and scaling, load-tested at 1
 
 - **This project is for learning.** I should know and understand everything in it. Tell me what you are doing and why.
 - **Every decision goes through me.** Give me the options and your pick, then wait for my answer. This includes libraries, tools, schema, structure and design.
-- **Keep explanations short and to the point.** I will ask if I want detail.
-- **Log every decision** I make in `DOC/Decision Log.md`, with my reason. If I give no reason, say so; don't invent one.
+- **Log every decision** I make in `DOC/Decision Log.md`, with my reason and why not the others. If I give no reason, say so; don't invent one. Mark reasons that come from your comparison and not from me.
 - **I hand-write the booking logic and the locking strategy** (from the project plan). AI can generate Kubernetes YAML, k6 scripts and boilerplate.
 
 ## Language
