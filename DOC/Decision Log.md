@@ -76,3 +76,10 @@ Every decision made on the Flash-Sale Platform, and why. Add new entries at the 
 - **Decided by:** me (accepted the AI's suggestion)
 - **Decision:** documentation-only changes go on `docs/<name>` branches. Adds to D3.
 - **Why:** no reason given.
+
+## D8. Open a pull request when a feature is complete
+
+- **Date:** 2026-11-30
+- **Decided by:** me
+- **Decision:** when the work on a feature is complete, open a pull request into `develop`. Adds to D3.
+- **Why:** no reason given.

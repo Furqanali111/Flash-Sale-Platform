@@ -28,3 +28,4 @@ A learning project: Temporal, Postgres, Kubernetes and scaling, load-tested at 1
   - `docs/<name>` for documentation-only changes
 - Use the same pattern for other kinds of work, but ask me before adding a new prefix.
 - Don't commit feature or bug work directly to `develop`.
+- When the work on a feature is complete, open a pull request into `develop`. I decide when it merges.
